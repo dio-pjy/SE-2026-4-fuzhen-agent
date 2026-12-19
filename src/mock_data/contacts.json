@@ -1,0 +1,7 @@
+{
+  "_note": "纯模拟家属联系人，账号仅在本机模拟使用，不含真实姓名与联系方式。",
+  "user_id": "U001",
+  "contacts": [
+    {"contact_id": "C001", "relation": "女儿", "name": "李女士（模拟）", "account": "family-daughter", "channel": "模拟站内信"}
+  ]
+}

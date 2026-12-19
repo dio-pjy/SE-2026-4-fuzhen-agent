@@ -1,0 +1,9 @@
+{
+  "_note": "纯模拟的复诊材料清单模板。",
+  "materials": [
+    {"hospital_id": "H001", "department_id": "D001", "items": ["身份证", "医保卡", "既往病历本", "近三个月检查报告", "当前用药清单"]},
+    {"hospital_id": "H001", "department_id": "D002", "items": ["身份证", "医保卡", "既往病历本", "近期血糖记录", "当前用药清单"]},
+    {"hospital_id": "H002", "department_id": "D004", "items": ["身份证", "医保卡", "既往病历本", "当前用药清单"]},
+    {"hospital_id": "H002", "department_id": "D005", "items": ["身份证", "医保卡", "既往病历本", "近期检查报告"]}
+  ]
+}

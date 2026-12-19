@@ -1,0 +1,12 @@
+{
+  "_note": "纯模拟的出行参数，用于计算建议出发时间。buffer_minutes 为按交通方式预留的缓冲时间。",
+  "routes": [
+    {"hospital_id": "H001", "transport": "公交", "distance_km": 5.0, "duration_min": 30},
+    {"hospital_id": "H001", "transport": "打车", "distance_km": 5.0, "duration_min": 15},
+    {"hospital_id": "H001", "transport": "地铁", "distance_km": 5.0, "duration_min": 25},
+    {"hospital_id": "H002", "transport": "公交", "distance_km": 4.0, "duration_min": 25},
+    {"hospital_id": "H002", "transport": "打车", "distance_km": 4.0, "duration_min": 12},
+    {"hospital_id": "H002", "transport": "地铁", "distance_km": 4.0, "duration_min": 20}
+  ],
+  "buffer_minutes": {"公交": 20, "地铁": 15, "打车": 10, "步行": 10}
+}

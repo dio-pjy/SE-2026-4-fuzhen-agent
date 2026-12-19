@@ -1,0 +1,38 @@
+@startuml
+title 复诊事项协同办理智能体 —— 用例图
+left to right direction
+skinparam packageStyle rectangle
+
+actor "老年用户" as User
+actor "家属（模拟接收者）" as Family
+actor "模拟外部服务\n（医院预约 / 日程 / 出行 / 通知）" as Mock
+
+rectangle "复诊事项协同办理智能体" {
+  usecase "UC-01 受理需求并补全信息" as UC01
+  usecase "UC-02 生成与调整办理计划" as UC02
+  usecase "UC-03 查询并预约时段" as UC03
+  usecase "UC-04 冲突检查与创建提醒" as UC04
+  usecase "UC-05 出行规划与家属通知" as UC05
+  usecase "UC-06 处理异常" as UC06
+  usecase "UC-07 查看事项卡片" as UC07
+  usecase "UC-08 服务边界与紧急情况" as UC08
+}
+
+User --> UC01
+User --> UC02
+User --> UC03
+User --> UC04
+User --> UC05
+User --> UC06
+User --> UC07
+User --> UC08
+
+UC03 --> Mock
+UC04 --> Mock
+UC05 --> Mock
+UC06 --> Mock
+UC05 --> Family : 模拟通知
+UC01 ..> UC06 : 信息不完整
+UC06 ..> UC02 : 调整后重新计划
+UC03 ..> UC07 : 完成后
+@enduml
