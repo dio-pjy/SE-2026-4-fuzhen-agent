@@ -7,8 +7,6 @@ from __future__ import annotations
 
 from typing import Iterable
 
-from openai import OpenAI
-
 from .config import settings
 
 
@@ -26,6 +24,8 @@ def chat(
     """调用 DeepSeek，返回纯文本。未配置密钥或调用失败时抛出异常。"""
     if not settings.llm_enabled:
         raise RuntimeError("未配置 DEEPSEEK_API_KEY，请使用规则引擎兜底")
+
+    from openai import OpenAI
 
     client = OpenAI(
         api_key=settings.api_key,
